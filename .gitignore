@@ -19,6 +19,8 @@
 
 # production
 /build
+public/references
+public/assets
 
 # misc
 .DS_Store
